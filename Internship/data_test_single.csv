@@ -1,0 +1,2 @@
+time_stamp,temperature_C,humidity_%,vibration,CPU_usage_%,network_packets,CO2_ppm,GPS_spoofing_score,intrusion_attempts,drone_detection_prob,pump_command_state,valve_open_pct
+2025-01-14 13:48:00,24.71,51.33,0.336,73.27,185,404.2,0.062,2,0.024,0,18.41
